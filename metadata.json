@@ -1,0 +1,6 @@
+{
+  "name": "DPCOE Hostel Gatepass Portal",
+  "description": "Official Hostel Gatepass, Movement Tracking, Complaint Resolution, and Campus Safety Portal for Dhole Patil College of Engineering, Pune.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
